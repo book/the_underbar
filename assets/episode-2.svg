@@ -7,7 +7,7 @@
    viewBox="0 0 25 25"
    version="1.1"
    id="svg134"
-   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
    sodipodi:docname="episode-2.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -26,15 +26,15 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="7.23"
-     inkscape:cx="41.493776"
-     inkscape:cy="48.755187"
-     inkscape:window-width="1920"
-     inkscape:window-height="1163"
+     inkscape:zoom="5.63"
+     inkscape:cx="50"
+     inkscape:cy="50"
+     inkscape:window-width="1837"
+     inkscape:window-height="1011"
      inkscape:window-x="0"
-     inkscape:window-y="1388"
+     inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="the_underbar" />
+     inkscape:current-layer="layer3" />
   <defs
      id="defs131" />
   <g
@@ -50,18 +50,10 @@
          id="layer3"
          inkscape:label="version"
          transform="matrix(1.2518451,0,0,1.2506148,42.026867,138.96514)">
-        <text
-           xml:space="preserve"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12px;font-family:'EB Garamond';-inkscape-font-specification:'EB Garamond, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;stroke-width:0.25"
-           x="12.871"
-           y="7.434"
+        <path
+           d="m 14.419,6.186 1.62,-2.232 C 16.147,3.81 16.147,3.87 16.147,4.002 v 2.232 c 0,0.132 -0.024,0.156 -0.156,0.156 h -1.428 c -0.228,0 -0.252,-0.048 -0.144,-0.204 z m 2.46,-3.936 c -0.108,0 -0.288,0.048 -0.408,0.228 l -2.7,3.756 c -0.192,0.264 -0.396,0.456 -0.396,0.624 0,0.144 0.06,0.288 0.18,0.288 h 2.424 c 0.144,0 0.168,0.036 0.168,0.18 v 1.776 c 0,0.18 0.06,0.36 0.324,0.36 0.336,0 0.672,-0.24 0.672,-0.576 V 7.314 c 0,-0.156 0.048,-0.18 0.216,-0.18 h 0.804 c 0.384,0 0.612,-0.252 0.612,-0.516 0,-0.156 -0.06,-0.228 -0.192,-0.228 h -1.188 c -0.228,0 -0.252,-0.048 -0.252,-0.168 V 2.598 c 0,-0.252 -0.06,-0.348 -0.264,-0.348 z m 5.603992,4.368 -1.26,0.012 c -0.072,0 -0.18,-0.048 -0.108,-0.096 0.12,-0.084 0.996,-0.996 1.356,-1.44 0.42,-0.516 0.84,-1.008 0.84,-1.512 0,-0.756 -0.648,-1.296 -1.416,-1.296 -1.416,0 -1.98,1.14 -1.98,1.248 0,0.072 0.084,0.264 0.156,0.264 0.072,0 0.132,-0.072 0.18,-0.12 0.408,-0.456 0.756,-0.576 1.296,-0.576 0.456,0 0.744,0.264 0.744,0.828 0,0.972 -1.62,2.352 -1.884,2.568 -0.192,0.156 -0.42,0.36 -0.624,0.564 -0.048,0.048 -0.084,0.096 -0.084,0.144 0,0.048 0.156,0.252 0.192,0.252 0.06,0 1.044,-0.072 1.824,-0.072 0.684,0 1.224,0.072 1.668,0.072 0.168,0 0.612,-0.876 0.612,-1.476 0,-0.204 -0.06,-0.3 -0.168,-0.3 -0.12,0 -0.252,0.252 -0.516,0.576 -0.192,0.228 -0.492,0.396 -0.828,0.36 z"
            id="text1048"
-           transform="translate(-2.788797e-7)"><tspan
-             sodipodi:role="line"
-             id="tspan1046"
-             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:11.99999998px;font-family:'EB Garamond';-inkscape-font-specification:'EB Garamond, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;stroke-width:0.25"
-             x="12.871"
-             y="7.434">42</tspan></text>
+           aria-label="42" />
       </g>
       <text
          xml:space="preserve"
