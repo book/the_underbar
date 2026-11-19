@@ -305,7 +305,7 @@ for my $number ( 0 .. $vars{episodes}->$#* ) {
 # build the feed
 my $dst = $output_dir->child('feed.rss');
 if ( !-e $dst || $dst->stat->mtime < $latest_dep || $option{force} ) {
-    warn "Generatring feed $dst\n";
+    warn "Generating feed $dst\n";
     my $podcast = $vars{podcast};
     my $feed    = XML::RSS->new( version => '2.0', encoding => 'UTF-8' );
     $feed->add_module(
