@@ -379,7 +379,7 @@ if ( !-e $dst || $dst->stat->mtime < $latest_dep || $option{force} ) {
         );
     }
 
-    $dst->spew(
+    $dst->spew_utf8(
         # fix itunes:email, as XML::RSS doesn't seem to support nesting
         $feed->as_string =~
           s{(?<=<itunes:owner>)([^<]*)}{<itunes:email>$1</itunes:email>}r
