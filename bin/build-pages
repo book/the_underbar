@@ -168,6 +168,7 @@ $vars{cast}{$_}{avatar_url} =
   for keys $vars{cast}->%*;
 
 for ( $vars{episodes}->@* ) {
+    $output_dir->child( 'episodes', $_->{number} )->mkdir;
     if ( $_->{file} ) {
         $_->{file_url} =    # add the analytics prefix if needed
           join( '/',
@@ -186,7 +187,7 @@ for my $src ( $todo{tmpl}->@* ) {
 
     # output dir for the file: we keep the same structure as in content/
     my $parent = $output_dir->child( $src->relative($content_dir) )->parent;
-    $parent->mkpath unless -e $parent;
+    $parent->mkdir unless -e $parent;
 
     # we could skip generating if the source is older than the destination,
     # but we'd also need to take the templates and YAML files into account
@@ -237,7 +238,7 @@ for my $src ( $todo{copy}->@* ) {
 
     # output dir for the file: we keep the same structure as in content/
     my $parent = $output_dir->child( $src->relative($content_dir) )->parent;
-    $parent->mkpath unless -e $parent;
+    $parent->mkdir unless -e $parent;
 
     # only copy if the source is more recent than the destination
     my $dst = $parent->child( $src->basename =~ s/\.md\z/.html/r );
