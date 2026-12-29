@@ -235,6 +235,9 @@ other podcasts:
 * [En Underbar Pod med Clara och Erica](https://podcasts.apple.com/us/podcast/en-underbar-pod-med-clara-och-erica/id1148963533)
   is a Swedish ("underbar" means "wonderful" in Swedish) podcast.
   Started in August 2016, 174 episodes, with the last episode published in June 2021.
+* [Buried Under the Bar](https://open.spotify.com/show/5Sx6sOKRNAFnbq8JJsSD9g)
+  is a bodybuilding and fitness podcast. Started in July 2020, 21 episodes,
+  with the last episode published in December 2020.
 * [Under BAR Review](https://linktr.ee/underbarreview) is a fútbol
   podcast, by "a few friends who love the game, cracking open beers
   and talking teams, matches, players, rivalries, and all the drama in
