@@ -230,10 +230,11 @@ podcast, it turns out I didn't really. The name is already used by
 other podcasts:
 
 * [Under The Bar](https://underthebarpodcast.com/) is a Sydney-based
-  fitness podcast (last episode published in July 2021).
+  fitness podcast. Started in November 2015, ran for 127 episodes, with
+  the last episode published in July 2021.
 * [En Underbar Pod med Clara och Erica](https://podcasts.apple.com/us/podcast/en-underbar-pod-med-clara-och-erica/id1148963533)
-  is a Swedish ("underbar" means "wonderful" in Swedish) podcast (last
-  episode published in June 2021).
+  is a Swedish ("underbar" means "wonderful" in Swedish) podcast.
+  Started in August 2016, 174 episodes, with the last episode published in June 2021.
 * [Under BAR Review](https://linktr.ee/underbarreview) is a fútbol
   podcast, by "a few friends who love the game, cracking open beers
   and talking teams, matches, players, rivalries, and all the drama in
