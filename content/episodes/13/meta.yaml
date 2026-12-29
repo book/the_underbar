@@ -1,0 +1,18 @@
+title: PPI
+description: >
+  During the Perl Toolchain Summit 2026 in Vienna, we interviewed
+  Christian Walde (Mithaldu), the maintainer of PPI. Our conversation
+  covered [PPI](https://metacpan.org/pod/PPI),
+  [Perl::Critic](https://metacpan.org/pod/Perl::Critic) and the role
+  and expectations of the maintainer of an open source project.
+file: the_underbar-13-PPI.mp3
+cast:
+- BOOK
+- OALDERS
+- MITHALDU
+recorded: 2026-04-26
+published: 2026-12-29 20:00
+editors:
+- BOOK
+thanks:
+- PTS2026-SJN
